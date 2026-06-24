@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Model weights — too large for version control (up to 1.6 GB per directory).
+# Regenerate with: python scripts/optimize.py
+# Fine-tuned checkpoints: python scripts/train.py --phase 1 (or --phase 2)
+#
+# checkpoints/onnx-fp32/       plain ONNX export (~1.6 GB)
+# checkpoints/onnx-quantized/  INT8 quantized ONNX (~403 MB)
+# checkpoints/flan-t5-paws/    Phase 1 fine-tuned checkpoint (~950 MB)
+# checkpoints/flan-t5-cover-letters/  Phase 2 domain-adapted checkpoint
+checkpoints/
+*.onnx
+*.bin
+*.safetensors
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.env
+*.env
+
+# Logs
+*.log
+
+# Generated data (too large for version control)
+data/raw/
+data/generated/
+data/filtered/
+
+# Evaluation results (regenerate with scripts/evaluate.py)
+results/
